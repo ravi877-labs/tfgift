@@ -6,9 +6,9 @@ resource "azurerm_virtual_network" "vnet" {
   name = "vnet11"
   resource_group_name = "TCS-TF-Labs"
   location = "centralindia"
-  address_space = [ "10.11.0.0/16" ]
+  address_space = [ "10.135.0.0/16" ]
   tags = {
-    purpose = "demo"
+    purpose = "demoravi"
     git = "true"
     env = "devenv"
   }
