@@ -8,4 +8,8 @@ resource "azurerm_virtual_network" "vnet" {
     purpose = "demo"
     git = "true"
   }
+
+tags = {
+    purpose = "ravitestgit"
+
 }
