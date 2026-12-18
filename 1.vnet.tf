@@ -10,6 +10,6 @@ resource "azurerm_virtual_network" "vnet" {
   }
 
 tags = {
-    purpose = "ravitestgit"
+    purpose = "ravitestgit1"
 
 }
